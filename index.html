@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/bondly.png" sizes="16x16" type="image/png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Login | Bondly</title>
+</head>
+<body class="bg-gray-100">
+    <div class="flex items-center justify-center min-h-screen space-x-80">
+        <div class="p-5">
+            <h1 class="font-extrabold text-blue-600 tracking-wide text-7xl">Bondly</h1>
+            <p class="font-semibold text-[19px]">Bondly helps you stay connected and build stronger bonds <br> with the people who matter most.</p>
+        </div>
+        <div class="bg-gray-100">
+            <div class="bg-white w-[430px] space-y-5 p-6 flex flex-col gap-1 rounded-xl shadow-lg">
+                <form action="homepage.html" class="flex flex-col gap-5">
+                    <input class="p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" type="text" name="email" placeholder="Email or phone number" required>
+                    <input class="p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" type="password" name="password" placeholder="Password" required>
+                    <button class="bg-blue-600 text-2xl font-extrabold text-white tracking-wide p-3 rounded-lg hover:bg-blue-700 transition" type="submit">
+                        Log in
+                    </button>
+                </form>
+                
+                <a href="#" class="block text-[15px] text-blue-600 text-center mt-3 hover:underline">
+                    Forgotten password?
+                </a>
+                
+                <hr class="my-4">
+                
+                <div class="flex justify-center">
+                    <a href="#" class="p-3 rounded-lg bg-green-600 text-white font-bold hover:bg-green-700 transition">
+                        Create new account
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
